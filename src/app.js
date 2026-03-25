@@ -44,12 +44,12 @@ async function handleGenerate() {
   const length = lengthSelect.value;
 
   if (!post) {
-    setStatus('Colle un post avant de generer.');
+    setStatus('Colle un post avant de générer.');
     return;
   }
 
   generateButton.disabled = true;
-  setStatus('Generation en cours...');
+  setStatus('Génération en cours...');
   track('generate_click', { tone, length });
 
   try {
@@ -61,12 +61,12 @@ async function handleGenerate() {
 
     const payload = await response.json();
     if (!response.ok) {
-      throw new Error(payload.error || 'Generation impossible');
+      throw new Error(payload.error || 'Génération impossible');
     }
 
     const replies = Array.isArray(payload.replies) ? payload.replies : [];
     if (replies.length !== 3) {
-      throw new Error('La reponse IA n a pas retourne 3 propositions');
+      throw new Error("Le modèle n'a pas renvoyé 3 propositions");
     }
 
     incrementStat('generations');
@@ -83,9 +83,9 @@ async function handleGenerate() {
 
     const stats = readStats();
     if (stats.generations >= freeTrialGenerations) {
-      setStatus(`Tu as depasse ${freeTrialGenerations} generations. Le bon test maintenant, c'est voir qui clique sur l upgrade a 5EUR/mois.`);
+      setStatus(`Tu as dépassé ${freeTrialGenerations} générations. Le vrai test maintenant, c'est de voir qui clique sur l'offre bêta à 5EUR/mois.`);
     } else {
-      setStatus('3 reponses generees.');
+      setStatus('3 réponses générées.');
     }
   } catch (error) {
     incrementStat('generationErrors');
@@ -99,8 +99,8 @@ async function handleGenerate() {
 
 function handleClear() {
   postInput.value = '';
-  repliesEl.innerHTML = '<p class="empty">Aucune reponse generee pour l instant.</p>';
-  setStatus('Contenu vide.');
+  repliesEl.innerHTML = "<p class=\"empty\">Aucune réponse générée pour l'instant.</p>";
+  setStatus('Contenu vidé.');
 }
 
 function setStatus(message) {
@@ -110,7 +110,7 @@ function setStatus(message) {
 function renderReplies(replies) {
   repliesEl.innerHTML = replies.map((reply, index) => `
     <article class="reply-card">
-      <h3>Reponse ${index + 1}</h3>
+      <h3>Réponse ${index + 1}</h3>
       <p>${escapeHtml(reply)}</p>
       <button class="button reply-copy" data-copy="${index}" type="button">Copier</button>
     </article>
@@ -123,7 +123,7 @@ function renderReplies(replies) {
       incrementStat('copies');
       renderStats();
       track('copy_click', { index: idx + 1 });
-      setStatus(`Reponse ${idx + 1} copiee.`);
+      setStatus(`Réponse ${idx + 1} copiée.`);
     });
   });
 }
@@ -132,11 +132,11 @@ function renderStats() {
   const stats = readStats();
   const rows = [
     ['Visites', stats.visits],
-    ['Generations', stats.generations],
+    ['Générations', stats.generations],
     ['Copies', stats.copies],
-    ['Clicks upgrade', stats.upgradeClicks],
-    ['Erreurs generation', stats.generationErrors],
-    ['Signal a surveiller', `${Math.round((stats.copies / Math.max(stats.generations, 1)) * 100)}% de copy rate`]
+    ["Clics d'upgrade", stats.upgradeClicks],
+    ['Erreurs génération', stats.generationErrors],
+    ['Signal à surveiller', `${Math.round((stats.copies / Math.max(stats.generations, 1)) * 100)}% de taux de copie`]
   ];
 
   statsEl.innerHTML = rows.map(([label, value]) => `
@@ -151,7 +151,7 @@ function renderHistory() {
   const history = readHistory();
 
   if (!history.length) {
-    historyEl.innerHTML = '<p class="empty">Pas encore d historique.</p>';
+    historyEl.innerHTML = "<p class=\"empty\">Pas encore d'historique.</p>";
     return;
   }
 

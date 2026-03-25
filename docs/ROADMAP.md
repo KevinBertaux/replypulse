@@ -1,67 +1,82 @@
-# Roadmap V1
+# Roadmap
 
-## Objectif
+Cette roadmap part d'un constat simple : on a un socle, pas encore un produit.
 
-Sortir une V1 testable en moins d'une semaine, obtenir du signal d'usage, puis trancher Go ou No-Go sans auto-intoxication.
+## Phase 0 - Recadrage
 
-## Milestones
+Objectif :
 
-### M0 - Repo propre
+- remettre la doc en adéquation avec le projet réel
+- choisir une cible initiale unique
+- choisir une promesse centrale unique
+- définir ce que `0.1` veut dire concrètement
 
-- web app Vite
-- serveur local
-- structure `docs/`, `legacy/`, `src/`, `server/`
-- commandes de dev et build fiables
+Critères de sortie :
 
-Definition of done:
-- `npm run dev -- --host 0.0.0.0` fonctionne
-- `npm run build` fonctionne
+- un humain externe comprend le projet en moins de 30 secondes
+- on sait dire pour qui ReplyPulse existe en premier
+- on sait ce qu'on cherche à mesurer avant d'ajouter de nouvelles features
 
-### M1 - Produit testable
+## Release 0.1 - Prototype montrable
 
-- landing claire
-- app avec 3 reponses
-- historique local
-- telemetrie locale
-- admin avec simulateur de cout
+Objectif :
 
-Definition of done:
-- un utilisateur peut tester sans aide
-- les clics copy et upgrade sont tracables
+- avoir une landing et une app qui racontent la même histoire
+- permettre à 5 à 10 prospects de tester le concept sans explication longue
+- mesurer si les réponses sont vraiment copiées
 
-### M2 - Monetisation beta
+Contenu cible :
 
-- lien Stripe reel
-- prix affiche proprement
-- CTA beta clair
+- une promesse claire
+- une cible claire
+- une app qui prend un post, un ton, une longueur, et renvoie 3 réponses
+- une télémétrie simple : visite, génération, copie, clic upgrade
+- un protocole de test manuel
 
-Definition of done:
-- l'utilisateur peut aller du test a l'intention de payer sans friction technique
+Critères de sortie :
 
-### M3 - Go/No-Go
+- on peut envoyer un lien à un prospect sans devoir l'accompagner en visio
+- au moins 30 générations réelles ont été observées
+- on sait lire un `copy_rate` sans bricolage
 
-- au moins 30 generations observees
-- copy rate lisible
-- clics upgrade lisibles
-- decision formelle prise
+## Release 0.2 - Bêta payable
 
-## Regle Go / No-Go
+Objectif :
+
+- brancher un chemin de paiement simple
+- vérifier qu'il existe un début d'intention à payer
+
+Contenu cible :
+
+- vrai pricing bêta
+- vrai lien Stripe
+- message d'upgrade cohérent avec la promesse
+- texte produit moins confus
+
+Critères de sortie :
+
+- un prospect peut tester puis payer sans aide technique
+- on peut mesurer `upgrade_click_rate`
+- on sait si la promesse mérite d'être poussée ou non
+
+## Go / Hold / No-Go
 
 ### Go
 
 - `copy_rate >= 35%`
-- `upgrade_click_rate >= 5%`
-- erreurs faibles
-- retours qualitatifs non catastrophiques
+- au moins `5` utilisateurs réels ont testé
+- au moins `2` sessions de retour ou demandes de continuer
+- au moins `1` signal de paiement crédible
 
 ### Hold
 
-- `copy_rate entre 20% et 35%`
-- peu ou pas de clics upgrade
-- besoin de retravailler prompt, pricing ou positionnement
+- `copy_rate` entre `20%` et `35%`
+- commentaires utiles mais output jugé encore trop générique
+- besoin de retravailler le positionnement ou la qualité des réponses
 
 ### No-Go
 
-- `copy_rate < 20%` apres au moins 30 generations
-- les utilisateurs trouvent ca "sympa" mais ne copient pas
-- aucun signal de repetition ou d'interet pricing
+- `copy_rate < 20%` après un minimum de `30` générations
+- feedback récurrent : "sympa mais je ne publierais pas ça"
+- aucune répétition d'usage
+- aucun intérêt pricing, même faible

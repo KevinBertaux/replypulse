@@ -11,35 +11,35 @@
     <section class="card app-header">
       <div>
         <p class="eyebrow">ReplyPulse Admin</p>
-        <h1>Piloter le test, pas fantasmer le produit</h1>
-        <p class="lede">Cette page sert a lire la telemetrie locale, simuler les couts et garder un cap Go/No-Go simple.</p>
+        <h1>Piloter le recadrage et le test</h1>
+        <p class="lede">Cette page sert à lire la télémétrie locale, à simuler les coûts et à garder le projet honnête.</p>
       </div>
       <div class="hero-actions">
         <a class="button" href="/app.html">Retour app</a>
-        <a class="button" href="/v1-plan.html">Plan V1</a>
+        <a class="button" href="/v1-plan.html">Cadre 0.1</a>
       </div>
     </section>
 
     <section class="admin-grid">
       <div class="admin-stack">
         <article class="card">
-          <h2>Telemetrie locale</h2>
+          <h2>Télémétrie locale</h2>
           <div id="admin-stats" class="stats"></div>
           <p id="decision-status" class="note muted">Pas assez de signal pour trancher.</p>
         </article>
 
         <article class="card">
-          <h2>Roadmap V1</h2>
+          <h2>Roadmap</h2>
           <div id="roadmap-summary" class="stack"></div>
         </article>
       </div>
 
       <div class="admin-stack">
         <article class="card">
-          <h2>Simulateur de cout</h2>
+          <h2>Simulateur de coût</h2>
           <div class="simulator-grid">
             <label class="field">
-              <span>Provider</span>
+              <span>Fournisseur IA</span>
               <select id="provider-select">
                 <option value="gpt-5-mini">OpenAI GPT-5 mini</option>
                 <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite</option>
@@ -50,15 +50,15 @@
               <input id="budget-input" type="number" min="0" step="0.01" value="5">
             </label>
             <label class="field">
-              <span>Tokens input / generation</span>
+              <span>Tokens input / génération</span>
               <input id="input-tokens-input" type="number" min="1" step="1" value="600">
             </label>
             <label class="field">
-              <span>Tokens output / generation</span>
+              <span>Tokens output / génération</span>
               <input id="output-tokens-input" type="number" min="1" step="1" value="540">
             </label>
             <label class="field">
-              <span>Generations gratuites / user</span>
+              <span>Générations gratuites / user</span>
               <input id="free-trial-input" type="number" min="1" step="1" value="5">
             </label>
             <label class="field">

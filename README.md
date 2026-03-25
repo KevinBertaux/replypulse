@@ -1,8 +1,41 @@
 # ReplyPulse
 
-ReplyPulse est une web app minimaliste pour generer 3 reponses professionnelles a partir d'un post source.
+ReplyPulse est un dépôt de cadrage et de validation produit, pas encore un produit vendable.
 
-## Demarrage
+L'hypothèse centrale est simple :
+
+> des indépendants et profils pro paieront pour obtenir 3 réponses publiables à partir d'un post, plus vite et sans sonner générique.
+
+Le dépôt contient aujourd'hui :
+
+- un prototype de landing
+- un prototype d'app de génération
+- une page admin locale pour lire quelques signaux et simuler les coûts
+- les artefacts de l'ancienne extension Chrome rangés dans `legacy/`
+- la documentation de cadrage pour les cycles `0.1` et `0.2`
+
+## État du projet
+
+- socle technique : présent
+- promesse produit : encore à affiner
+- cible exacte : pas encore figée
+- paiement : non branché
+- fournisseur IA : non tranché
+- production : pas prête
+
+Le point important : on a du code, mais pas encore une offre nette. La priorité n'est pas d'ajouter des fonctionnalités. La priorité est de rendre le projet compréhensible, montrable, puis mesurable.
+
+## Documentation utile
+
+- [Vision produit](docs/VISION.md)
+- [Définition de l'ICP](docs/ICP.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Workflow git](docs/WORKFLOW.md)
+- [Scope 0.1](docs/scopes/0.1.md)
+- [Scope 0.2](docs/scopes/0.2.md)
+- [Backlog](docs/scopes/backlog.md)
+
+## Démarrage local
 
 1. Copier `.env.example` vers `.env`
 2. Remplir `GEMINI_API_KEY`
@@ -10,12 +43,12 @@ ReplyPulse est une web app minimaliste pour generer 3 reponses professionnelles 
 4. Lancer `npm install`
 5. Lancer `npm run dev -- --host 0.0.0.0`
 
-## Pages
+## Pages disponibles
 
-- `/` : landing
-- `/app.html` : app
-- `/admin.html` : admin et simulateur de cout
-- `/v1-plan.html` : plan V1
+- `/` : landing prototype
+- `/app.html` : prototype de l'app
+- `/admin.html` : lecture locale des stats et simulateur de coût
+- `/v1-plan.html` : ancienne page de plan, à traiter comme support interne
 
 ## Ports en dev
 
@@ -24,15 +57,16 @@ ReplyPulse est une web app minimaliste pour generer 3 reponses professionnelles 
 
 Le frontend appelle l'API via `/api` et Vite proxifie vers `3001`.
 
-## Structure
+## Structure du repo
 
 - `src/` : frontend Vite
-- `server/` : API serveur
-- `docs/` : roadmap, scopes, workflow
+- `server/` : API locale
+- `docs/` : vision, roadmap, workflow, scopes
 - `legacy/` : anciens artefacts de l'extension Chrome
+- `scripts/` : scripts utilitaires locaux
 
-## Etat
+## Ce qu'on n'affirme pas encore
 
-- V1 produit: en cours
-- Billing: a brancher
-- A/B test provider: non fait
+- ce repo ne prouve pas encore qu'il existe un vrai marché
+- ce repo ne contient pas encore une V1 publiable sans honte
+- ce repo n'a pas encore de parcours de paiement finalisé

@@ -3,46 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ReplyPulse Plan V1</title>
+  <title>ReplyPulse | Cadre 0.1</title>
   <script type="module" src="/src/plan.js"></script>
 </head>
 <body class="page page-plan">
   <main class="shell narrow">
     <section class="card prose">
       <p class="eyebrow">Document interne</p>
-      <h1>Plan V1 ReplyPulse</h1>
-      <p>Objectif: lancer une web app simple en une semaine, mesurer l'usage reel et chercher les premiers 5EUR a 20EUR/mois.</p>
+      <h1>Cadre 0.1 ReplyPulse</h1>
+      <p>Objectif : transformer un prototype technique en prototype montrable, avec une promesse claire et des critères Go / Hold / No-Go lisibles.</p>
 
-      <h2>Fonctionnalites exactes</h2>
+      <h2>Point de départ réel</h2>
       <ul>
-        <li>Coller un post source.</li>
-        <li>Choisir un ton.</li>
-        <li>Choisir une longueur.</li>
-        <li>Generer 3 reponses.</li>
-        <li>Copier une reponse.</li>
-        <li>Conserver un historique local.</li>
-        <li>Afficher un bloc beta a 5EUR/mois.</li>
+        <li>On a un socle technique.</li>
+        <li>On n'a pas encore une offre nette.</li>
+        <li>On n'a pas encore prouvé que les gens copient les sorties.</li>
+        <li>On n'a pas encore prouvé qu'ils paieraient.</li>
       </ul>
 
-      <h2>Stack minimale</h2>
+      <h2>Ce que 0.1 doit produire</h2>
       <ul>
-        <li>Vite pour le frontend.</li>
-        <li>Express pour l'API Gemini.</li>
-        <li>localStorage pour l'historique et quelques stats.</li>
-        <li>Stripe Payment Link pour le paiement.</li>
+        <li>Une cible initiale unique.</li>
+        <li>Une promesse centrale unique.</li>
+        <li>Une landing et une app qui racontent la même histoire.</li>
+        <li>Un moyen simple de mesurer générations, copies et clics upgrade.</li>
+        <li>Un test manuel sur de vrais prospects.</li>
       </ul>
 
-      <h2>Metriques a suivre</h2>
+      <h2>Ce qui reste hors scope</h2>
+      <ul>
+        <li>Extension Chrome.</li>
+        <li>Auth.</li>
+        <li>Base de données.</li>
+        <li>A/B test complexe.</li>
+        <li>Infra scalable.</li>
+      </ul>
+
+      <h2>Métriques à lire</h2>
       <ul>
         <li>visites</li>
-        <li>generations</li>
+        <li>générations</li>
         <li>copies</li>
         <li>clicks upgrade</li>
-        <li>retours dans la semaine</li>
+        <li>retours d'usage</li>
       </ul>
 
-      <h2>Message de landing</h2>
-      <p>3 reponses pro a n'importe quel post, en moins de 10 secondes.</p>
+      <h2>Signal attendu</h2>
+      <p>Si personne ne copie vraiment, le sujet n'est pas le pricing. Le sujet est soit la qualité des sorties, soit la promesse, soit la cible.</p>
+
+      <h2>Source de vérité</h2>
+      <p>Les docs de référence sont dans `docs/VISION.md`, `docs/ROADMAP.md` et `docs/scopes/`.</p>
     </section>
   </main>
 </body>
