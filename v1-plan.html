@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReplyPulse Plan V1</title>
+  <script type="module" src="/src/plan.js"></script>
+</head>
+<body class="page page-plan">
+  <main class="shell narrow">
+    <section class="card prose">
+      <p class="eyebrow">Document interne</p>
+      <h1>Plan V1 ReplyPulse</h1>
+      <p>Objectif: lancer une web app simple en une semaine, mesurer l'usage reel et chercher les premiers 5EUR a 20EUR/mois.</p>
+
+      <h2>Fonctionnalites exactes</h2>
+      <ul>
+        <li>Coller un post source.</li>
+        <li>Choisir un ton.</li>
+        <li>Choisir une longueur.</li>
+        <li>Generer 3 reponses.</li>
+        <li>Copier une reponse.</li>
+        <li>Conserver un historique local.</li>
+        <li>Afficher un bloc beta a 5EUR/mois.</li>
+      </ul>
+
+      <h2>Stack minimale</h2>
+      <ul>
+        <li>Vite pour le frontend.</li>
+        <li>Express pour l'API Gemini.</li>
+        <li>localStorage pour l'historique et quelques stats.</li>
+        <li>Stripe Payment Link pour le paiement.</li>
+      </ul>
+
+      <h2>Metriques a suivre</h2>
+      <ul>
+        <li>visites</li>
+        <li>generations</li>
+        <li>copies</li>
+        <li>clicks upgrade</li>
+        <li>retours dans la semaine</li>
+      </ul>
+
+      <h2>Message de landing</h2>
+      <p>3 reponses pro a n'importe quel post, en moins de 10 secondes.</p>
+    </section>
+  </main>
+</body>
+</html>

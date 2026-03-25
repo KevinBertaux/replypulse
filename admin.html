@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReplyPulse Admin</title>
+  <script type="module" src="/src/admin.js"></script>
+</head>
+<body class="page page-admin">
+  <main class="shell admin">
+    <section class="card app-header">
+      <div>
+        <p class="eyebrow">ReplyPulse Admin</p>
+        <h1>Piloter le test, pas fantasmer le produit</h1>
+        <p class="lede">Cette page sert a lire la telemetrie locale, simuler les couts et garder un cap Go/No-Go simple.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button" href="/app.html">Retour app</a>
+        <a class="button" href="/v1-plan.html">Plan V1</a>
+      </div>
+    </section>
+
+    <section class="admin-grid">
+      <div class="admin-stack">
+        <article class="card">
+          <h2>Telemetrie locale</h2>
+          <div id="admin-stats" class="stats"></div>
+          <p id="decision-status" class="note muted">Pas assez de signal pour trancher.</p>
+        </article>
+
+        <article class="card">
+          <h2>Roadmap V1</h2>
+          <div id="roadmap-summary" class="stack"></div>
+        </article>
+      </div>
+
+      <div class="admin-stack">
+        <article class="card">
+          <h2>Simulateur de cout</h2>
+          <div class="simulator-grid">
+            <label class="field">
+              <span>Provider</span>
+              <select id="provider-select">
+                <option value="gpt-5-mini">OpenAI GPT-5 mini</option>
+                <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Budget USD</span>
+              <input id="budget-input" type="number" min="0" step="0.01" value="5">
+            </label>
+            <label class="field">
+              <span>Tokens input / generation</span>
+              <input id="input-tokens-input" type="number" min="1" step="1" value="600">
+            </label>
+            <label class="field">
+              <span>Tokens output / generation</span>
+              <input id="output-tokens-input" type="number" min="1" step="1" value="540">
+            </label>
+            <label class="field">
+              <span>Generations gratuites / user</span>
+              <input id="free-trial-input" type="number" min="1" step="1" value="5">
+            </label>
+            <label class="field">
+              <span>Prix input / 1M</span>
+              <input id="input-price-input" type="number" min="0" step="0.01" value="0.25">
+            </label>
+            <label class="field">
+              <span>Prix output / 1M</span>
+              <input id="output-price-input" type="number" min="0" step="0.01" value="2">
+            </label>
+          </div>
+
+          <div id="simulator-output" class="simulator-output"></div>
+        </article>
+
+        <article class="card">
+          <h2>Scopes</h2>
+          <div id="scopes-summary" class="stack"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

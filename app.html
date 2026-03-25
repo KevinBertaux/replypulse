@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReplyPulse App</title>
+  <script type="module" src="/src/app.js"></script>
+</head>
+<body class="page page-app">
+  <main class="shell">
+    <section class="card app-header">
+      <div>
+        <p class="eyebrow">ReplyPulse App</p>
+        <h1>Genere 3 reponses prêtes a copier</h1>
+        <p class="lede">Ton objectif ici n'est pas de faire joli. C'est de gagner du temps et de voir si les gens copient vraiment les reponses.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button" id="admin-link" href="/admin.html">Admin</a>
+        <a class="button" href="/index.html">Retour landing</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="grid-2">
+        <label class="field">
+          <span>Ton</span>
+          <select id="tone">
+            <option value="professionnel">Professionnel</option>
+            <option value="chaleureux">Chaleureux</option>
+            <option value="incisif">Incisif</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Longueur</span>
+          <select id="length">
+            <option value="courte">Courte</option>
+            <option value="moyenne">Moyenne</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Post source</span>
+        <textarea id="post-input" placeholder="Colle ici le post auquel tu veux repondre..."></textarea>
+      </label>
+
+      <div class="toolbar">
+        <button class="button button-primary" id="generate-button" type="button">Generer 3 reponses</button>
+        <button class="button" id="clear-button" type="button">Vider</button>
+      </div>
+      <p class="status" id="status">Pret.</p>
+    </section>
+
+    <section class="grid-2">
+      <article class="card">
+        <h2>Reponses</h2>
+        <div id="replies" class="stack">
+          <p class="empty">Aucune reponse generee pour l'instant.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Signal produit</h2>
+        <div class="stats" id="stats"></div>
+        <div class="upgrade">
+          <p class="muted">Apres 5 generations, affiche un message d'upgrade mais ne casse pas le test.</p>
+          <a class="button button-primary" id="upgrade-link" href="#" rel="noreferrer">Passer en beta a 5EUR/mois</a>
+        </div>
+        <h3>Historique local</h3>
+        <div id="history" class="history">
+          <p class="empty">Pas encore d'historique.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
