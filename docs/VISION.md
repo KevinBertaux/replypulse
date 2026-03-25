@@ -26,20 +26,35 @@ La promesse proposée :
 
 > colle un post, choisis un ton, obtiens 3 réponses publiables en moins de 10 secondes.
 
+Version plus opérationnelle :
+
+> commente plus vite sur LinkedIn, sans sonner générique.
+
 ## Cible initiale proposée
 
 On ne vise pas "tout LinkedIn". On vise d'abord :
 
-- indépendants
-- consultants
-- freelances
-- qui commentent déjà un peu
-- qui veulent rester visibles
-- mais qui n'ont ni le temps ni l'envie de rédiger chaque commentaire depuis zéro
+- les freelances et indépendants B2B
+- qui utilisent déjà LinkedIn comme canal de visibilité ou de prospection
+- qui commentent déjà un peu, mais pas assez régulièrement
+- qui veulent gagner du temps sans publier des réponses génériques
 
 Cette cible est volontairement étroite. Si on ne sait pas convaincre ce groupe, élargir n'aidera pas.
 
 La définition plus précise de l'ICP se trouve dans [ICP.md](ICP.md).
+
+## Angle de vente retenu
+
+Pour `0.1`, l'angle principal est :
+
+- `70%` gain de temps
+- `30%` pertinence et naturel
+
+Pourquoi :
+
+- le gain de temps déclenche l'essai
+- la pertinence déclenche la copie
+- la répétition d'usage dépend des deux
 
 ## Ce que ReplyPulse n'est pas
 
@@ -55,7 +70,7 @@ La définition plus précise de l'ICP se trouve dans [ICP.md](ICP.md).
 - est-ce que les gens comprennent la promesse sans explication longue
 - est-ce qu'ils copient les réponses
 - est-ce qu'ils reviennent
-- est-ce qu'au moins quelques-uns demandent à continuer ou à payer
+- est-ce qu'au moins quelques-uns cliquent sur l'offre ou demandent à continuer
 
 ## Ce qui reste hors sujet pour `0.1`
 
@@ -80,8 +95,14 @@ La définition plus précise de l'ICP se trouve dans [ICP.md](ICP.md).
 
 `0.1` = quelque chose d'assez clair pour être montré à 5 à 10 prospects, avec un minimum de mesure pour savoir si le produit mérite d'aller vers `0.2`.
 
+Le paiement doit être présent, mais avec un poids secondaire :
+
+- `0.1` valide d'abord l'usage
+- `0.1` capte aussi l'intention de payer
+- `0.2` valide mieux la monétisation
+
 ## Questions ouvertes
 
-- Le premier angle de vente doit-il être "gagner du temps" ou "sonner plus pertinent" ?
-- La cible initiale doit-elle être plutôt freelance/consultant, sales, ou ghostwriter ?
-- Le paiement doit-il arriver dès `0.2`, ou faut-il d'abord valider la copie et la répétition d'usage ?
+- Quelle formulation vend le mieux ce mix : "commenter plus vite" ou "commenter plus vite sans sonner IA" ?
+- Quel niveau de qualité est jugé "copiable" par cet ICP ?
+- Quel seuil de répétition d'usage suffit pour valider `0.1` ?

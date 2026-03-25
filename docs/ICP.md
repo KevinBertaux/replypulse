@@ -11,6 +11,35 @@ En pratique, c'est le type de client qui a le plus de chances de :
 - en tirer de la valeur rapidement
 - accepter de payer tôt
 
+## ICP retenu pour `0.1`
+
+Pour ReplyPulse, l'ICP retenu à ce stade est :
+
+- freelance ou indépendant B2B
+- actif sur LinkedIn
+- déjà conscient que commenter l'aide à rester visible
+- pas assez discipliné ou disponible pour commenter souvent
+- sensible au gain de temps, mais allergique aux commentaires fades ou trop "IA"
+
+## Ce que cela implique
+
+Pour `0.1`, on assume :
+
+- un discours orienté LinkedIn
+- des exemples de posts et de réponses ancrés dans LinkedIn
+- une promesse de rapidité en premier
+- une promesse de pertinence en second
+
+Mais on n'enferme pas le produit techniquement dans LinkedIn :
+
+- pas d'extension en `0.1`
+- pas d'injection dans le DOM
+- pas d'automatisation de compte
+
+Autrement dit :
+
+> LinkedIn est le contexte d'usage de `0.1`, pas la dépendance technique du produit.
+
 ## Ce que l'ICP n'est pas
 
 L'ICP n'est pas :

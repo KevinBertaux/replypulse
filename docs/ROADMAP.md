@@ -27,17 +27,17 @@ Objectif :
 
 Contenu cible :
 
-- une promesse claire
-- une cible claire
+- une promesse claire pour des freelances et indépendants B2B actifs sur LinkedIn
 - une app qui prend un post, un ton, une longueur, et renvoie 3 réponses
 - une télémétrie simple : visite, génération, copie, clic upgrade
+- un lien de paiement minimal pour capter l'intention
 - un protocole de test manuel
 
 Critères de sortie :
 
 - on peut envoyer un lien à un prospect sans devoir l'accompagner en visio
 - au moins 30 générations réelles ont été observées
-- on sait lire un `copy_rate` sans bricolage
+- on sait lire un `taux de copie` et un minimum de répétition sans bricolage
 
 ## Release 0.2 - Bêta payable
 
@@ -61,17 +61,24 @@ Critères de sortie :
 
 ## Go / Hold / No-Go
 
+Poids de lecture recommandés pour `0.1` :
+
+- usage et copie : `50%`
+- retour et répétition d'usage : `35%`
+- clics d'upgrade et paiement : `15%`
+
 ### Go
 
 - `copy_rate >= 35%`
 - au moins `5` utilisateurs réels ont testé
-- au moins `2` sessions de retour ou demandes de continuer
-- au moins `1` signal de paiement crédible
+- au moins `2` retours d'usage ou sessions répétées
+- et, en bonus, au moins `1` signal de paiement crédible
 
 ### Hold
 
 - `copy_rate` entre `20%` et `35%`
 - commentaires utiles mais output jugé encore trop générique
+- répétition d'usage encore trop faible
 - besoin de retravailler le positionnement ou la qualité des réponses
 
 ### No-Go
