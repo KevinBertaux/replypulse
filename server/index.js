@@ -1,13 +1,18 @@
 import 'dotenv/config';
 import express from 'express';
-import { existsSync } from 'node:fs';
-import { resolve } from 'node:path';
 
 const app = express();
 const port = Number(process.env.PORT || 3001);
-const distDir = resolve(process.cwd(), 'dist');
 
 app.use(express.json({ limit: '1mb' }));
+
+app.get('/', (_req, res) => {
+  res.json({
+    service: 'replypulse-api',
+    status: 'ok',
+    note: 'Le frontend de dev est servi par Vite sur http://localhost:5173'
+  });
+});
 
 app.post('/api/generate', async (req, res) => {
   const apiKey = process.env.GEMINI_API_KEY;
@@ -83,14 +88,6 @@ app.post('/api/generate', async (req, res) => {
     });
   }
 });
-
-if (existsSync(distDir)) {
-  app.use(express.static(distDir));
-
-  app.get(/.*/, (_req, res) => {
-    res.sendFile(resolve(distDir, 'index.html'));
-  });
-}
 
 app.listen(port, () => {
   console.log(`ReplyPulse server running on http://localhost:${port}`);

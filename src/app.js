@@ -1,5 +1,5 @@
 import './styles.css';
-import { track } from './lib/analytics.js';
+import { track } from './lib/telemetry.js';
 import { escapeHtml, relativeDate } from './lib/ui.js';
 import { incrementStat, pushHistory, readConfig, readHistory, readStats } from './lib/storage.js';
 

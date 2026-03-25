@@ -17,6 +17,13 @@ ReplyPulse est une web app minimaliste pour generer 3 reponses professionnelles 
 - `/admin.html` : admin et simulateur de cout
 - `/v1-plan.html` : plan V1
 
+## Ports en dev
+
+- `5173` : frontend Vite
+- `3001` : API locale
+
+Le frontend appelle l'API via `/api` et Vite proxifie vers `3001`.
+
 ## Structure
 
 - `src/` : frontend Vite

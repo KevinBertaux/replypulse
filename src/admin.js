@@ -1,5 +1,5 @@
 import './styles.css';
-import { track } from './lib/analytics.js';
+import { track } from './lib/telemetry.js';
 import { readStats, writeConfig } from './lib/storage.js';
 
 const PROVIDER_PRESETS = {

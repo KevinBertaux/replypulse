@@ -1,5 +1,5 @@
 import './styles.css';
-import { track } from './lib/analytics.js';
+import { track } from './lib/telemetry.js';
 
 document.querySelectorAll('[data-track]').forEach((element) => {
   element.addEventListener('click', () => {
