@@ -14,20 +14,19 @@ const PROVIDER_PRESETS = {
 };
 
 const ROADMAP_ITEMS = [
-  { label: 'Landing + promesse claire', status: 'done' },
-  { label: 'App de generation 3 reponses', status: 'done' },
-  { label: 'Telemetrie locale simple', status: 'done' },
-  { label: 'Paiement beta via lien Stripe', status: 'in_progress' },
-  { label: 'Switch provider et A/B test', status: 'pending' },
-  { label: 'Verrou Go/No-Go V1', status: 'pending' }
+  { label: 'Recadrage docs et définition 0.1', status: 'in_progress' },
+  { label: 'Choisir une cible initiale unique', status: 'pending' },
+  { label: 'Aligner landing et app sur une seule promesse', status: 'pending' },
+  { label: 'Faire tester le prototype à de vrais prospects', status: 'pending' },
+  { label: 'Brancher un vrai pricing bêta', status: 'pending' },
+  { label: 'Trancher Go / Hold / No-Go', status: 'pending' }
 ];
 
 const SCOPE_ITEMS = [
-  { name: 'Core app V1', status: 'done', detail: 'landing, app, endpoint serveur, historique, stats locales' },
-  { name: 'Admin / cost simulator', status: 'done', detail: 'pilotage local des stats et budget test' },
-  { name: 'Billing beta', status: 'in_progress', detail: 'lier Stripe, afficher le vrai plan et tracer le clic upgrade' },
-  { name: 'Provider switch', status: 'pending', detail: 'gemini/openai avec config et mesure par provider' },
-  { name: 'A/B test', status: 'pending', detail: 'assignation user-level, copy rate et stop rule' }
+  { name: 'Socle technique', status: 'done', detail: 'Vite, API locale, pages prototype, télémétrie locale et simulateur de coût' },
+  { name: 'Cadrage 0.1', status: 'in_progress', detail: 'vision, roadmap, ICP, choix de la cible et de la promesse' },
+  { name: 'Prototype montrable', status: 'pending', detail: 'landing et app cohérentes, protocole de test, mesure du taux de copie' },
+  { name: 'Bêta payable 0.2', status: 'pending', detail: "pricing, Stripe, message d'upgrade, premiers signaux de paiement" }
 ];
 
 const providerSelect = document.getElementById('provider-select');
@@ -72,12 +71,12 @@ function renderStats() {
 
   const rows = [
     ['Visites app', stats.visits],
-    ['Generations', stats.generations],
+    ['Générations', stats.generations],
     ['Copies', stats.copies],
-    ['Copy rate', `${copyRate}%`],
-    ['Clicks upgrade', stats.upgradeClicks],
-    ['Upgrade rate', `${upgradeRate}%`],
-    ['Erreurs generation', stats.generationErrors]
+    ['Taux de copie', `${copyRate}%`],
+    ["Clics d'upgrade", stats.upgradeClicks],
+    ["Taux d'upgrade", `${upgradeRate}%`],
+    ['Erreurs génération', stats.generationErrors]
   ];
 
   adminStats.innerHTML = rows.map(([label, value]) => `
@@ -89,16 +88,16 @@ function renderStats() {
 
   if (stats.generations < 30) {
     decisionStatus.className = 'note muted';
-    decisionStatus.textContent = 'No-Go decision impossible pour l instant: il faut au moins 30 generations pour lire autre chose que du bruit.';
+    decisionStatus.textContent = "Décision No-Go impossible pour l'instant : il faut au moins 30 générations pour lire autre chose que du bruit.";
   } else if (copyRate >= 35 && upgradeRate >= 5) {
     decisionStatus.className = 'note status-good';
-    decisionStatus.textContent = 'Signal encourageant: les gens copient et certains regardent le pricing. Continue et instrumente le paiement.';
+    decisionStatus.textContent = "Signal encourageant : les gens copient, certains regardent l'offre, et le projet mérite d'aller en bêta.";
   } else if (copyRate >= 20) {
     decisionStatus.className = 'note status-warn';
-    decisionStatus.textContent = 'Signal moyen: usage visible mais monetisation encore fragile. Travailler la qualite des sorties et le pricing.';
+    decisionStatus.textContent = 'Signal moyen : usage visible mais monétisation encore fragile. Travailler la qualité des sorties et le pricing.';
   } else {
     decisionStatus.className = 'note status-bad';
-    decisionStatus.textContent = 'No-Go probable si ce niveau persiste: les reponses ne donnent pas assez envie d etre copiees.';
+    decisionStatus.textContent = "No-Go probable si ce niveau persiste : les réponses ne donnent pas assez envie d'être copiées.";
   }
 }
 
@@ -136,9 +135,9 @@ function renderSimulator() {
   const usersCovered = costPerUser > 0 ? Math.floor(budget / costPerUser) : 0;
 
   simulatorOutput.innerHTML = [
-    ['Cout par generation', `$${costPerGeneration.toFixed(5)}`],
-    ['Cout par user gratuit', `$${costPerUser.toFixed(5)}`],
-    ['Users couverts par le budget', usersCovered],
+    ['Coût par génération', `$${costPerGeneration.toFixed(5)}`],
+    ['Coût par utilisateur gratuit', `$${costPerUser.toFixed(5)}`],
+    ['Utilisateurs couverts par le budget', usersCovered],
     ['Lecture prudente', usersCovered > 0 ? Math.floor(usersCovered * 0.8) : 0]
   ].map(([label, value]) => `
     <div class="stat">
@@ -165,5 +164,5 @@ function translateStatus(status) {
     return 'en cours';
   }
 
-  return 'a faire';
+  return 'à faire';
 }
