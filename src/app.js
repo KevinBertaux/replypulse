@@ -15,7 +15,6 @@ const repliesEl = document.getElementById('replies');
 const statsEl = document.getElementById('stats');
 const historyEl = document.getElementById('history');
 const upgradeLink = document.getElementById('upgrade-link');
-const adminLink = document.getElementById('admin-link');
 
 if (upgradeLink) {
   upgradeLink.href = import.meta.env.VITE_STRIPE_PAYMENT_LINK || '#';
@@ -24,10 +23,6 @@ if (upgradeLink) {
     renderStats();
     track('upgrade_click', { source: 'app' });
   });
-}
-
-if (adminLink) {
-  adminLink.addEventListener('click', () => track('admin_open_from_app'));
 }
 
 generateButton.addEventListener('click', handleGenerate);
@@ -83,7 +78,7 @@ async function handleGenerate() {
 
     const stats = readStats();
     if (stats.generations >= freeTrialGenerations) {
-      setStatus(`Tu as dépassé ${freeTrialGenerations} générations. Le vrai test maintenant, c'est de voir qui clique sur l'offre bêta à 5EUR/mois.`);
+      setStatus(`Tu as utilisé tes ${freeTrialGenerations} générations offertes. Tu peux maintenant passer à l'accès complet à 5EUR/mois.`);
     } else {
       setStatus('3 réponses générées.');
     }
@@ -131,12 +126,10 @@ function renderReplies(replies) {
 function renderStats() {
   const stats = readStats();
   const rows = [
-    ['Visites', stats.visits],
     ['Générations', stats.generations],
-    ['Copies', stats.copies],
-    ["Clics d'upgrade", stats.upgradeClicks],
-    ['Erreurs génération', stats.generationErrors],
-    ['Signal à surveiller', `${Math.round((stats.copies / Math.max(stats.generations, 1)) * 100)}% de taux de copie`]
+    ['Réponses copiées', stats.copies],
+    ['Taux de copie', `${Math.round((stats.copies / Math.max(stats.generations, 1)) * 100)}%`],
+    ['Erreurs', stats.generationErrors]
   ];
 
   statsEl.innerHTML = rows.map(([label, value]) => `
