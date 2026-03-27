@@ -18,21 +18,21 @@
 </head>
 <body class="page page-landing antialiased">
   <div class="landing-frame">
-    <header class="landing-topbar">
+    <header class="landing-topbar grid grid-cols-1 gap-4 md:grid-cols-[auto,1fr,auto] md:items-center md:gap-6">
       <a class="landing-brand" href="/">ReplyPulse</a>
-      <nav class="landing-nav" aria-label="Navigation principale">
+      <nav class="landing-nav flex flex-wrap gap-4 md:justify-center md:gap-6" aria-label="Navigation principale">
         <a href="#problem">Problème</a>
         <a href="#method">Méthode</a>
         <a href="#pricing">Prix</a>
       </nav>
-      <div class="landing-topbar-actions">
+      <div class="landing-topbar-actions flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <a class="landing-link" href="#method" data-track="cta_method_click">Comment ça marche</a>
         <a class="landing-button landing-button-primary" href="/app.html" data-track="cta_try_click">Essayer gratuitement</a>
       </div>
     </header>
 
     <main class="landing-shell">
-      <section class="landing-hero" id="top">
+      <section class="landing-hero grid gap-10 py-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(320px,.9fr)] lg:items-center" id="top">
         <div class="landing-hero-copy">
           <p class="landing-eyebrow">Accès anticipé</p>
           <h1>Réponds plus vite aux posts pros, sans sonner générique.</h1>
@@ -41,7 +41,7 @@
             à un post sans y passer 20 minutes, sans automatisation et sans réponse molle.
           </p>
 
-          <div class="landing-hero-actions">
+          <div class="landing-hero-actions mt-7 mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a class="landing-button landing-button-primary" href="/app.html" data-track="cta_try_click">Essayer gratuitement</a>
             <a class="landing-button landing-button-secondary" href="#pricing" data-track="cta_pricing_click">Voir le prix</a>
           </div>
@@ -50,7 +50,7 @@
             Pas d'automatisation. Pas d'accès à ton compte. Juste un copilote manuel pour répondre proprement.
           </p>
 
-          <div class="landing-proof-strip">
+          <div class="landing-proof-strip grid gap-3 sm:grid-cols-3">
             <div>
               <strong>3 réponses</strong>
               <span>par post collé</span>
@@ -131,7 +131,7 @@
           </p>
         </div>
 
-        <div class="landing-problem-grid">
+        <div class="landing-problem-grid grid gap-4 xl:grid-cols-[1.2fr_1fr_1fr]">
           <article class="landing-panel landing-panel-quote">
             <p>
               "Je veux rester visible, mais je n'ai pas envie de perdre 15 minutes sur
@@ -163,7 +163,7 @@
           </p>
         </div>
 
-        <div class="landing-value-grid">
+        <div class="landing-value-grid grid gap-4 md:grid-cols-3">
           <article class="landing-feature-card">
             <span class="landing-feature-index">01</span>
             <h3>Rapidité</h3>
@@ -188,7 +188,7 @@
           <h2>Trois étapes. Pas plus.</h2>
         </div>
 
-        <div class="landing-steps">
+        <div class="landing-steps grid gap-4 md:grid-cols-3">
           <article class="landing-step">
             <span class="landing-step-number">01</span>
             <h3>Tu colles le post</h3>
@@ -213,7 +213,7 @@
           <h2>Un post. Trois options. Une décision simple.</h2>
         </div>
 
-        <div class="landing-example-grid">
+        <div class="landing-example-grid grid gap-4 xl:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)] xl:items-start">
           <article class="landing-example-post">
             <p class="landing-example-title">Post source</p>
             <p>
@@ -254,7 +254,7 @@
           <h2>Un copilote manuel, pas une machine à poster.</h2>
         </div>
 
-        <div class="landing-guardrail-grid">
+        <div class="landing-guardrail-grid grid gap-4 md:grid-cols-3">
           <article class="landing-guardrail">
             <h3>Pas d'automatisation</h3>
             <p>ReplyPulse t'aide à rédiger. Il ne clique pas, ne poste pas et ne prend jamais la main à ta place.</p>
@@ -270,7 +270,7 @@
         </div>
       </section>
 
-      <section class="landing-section landing-pricing" id="pricing">
+      <section class="landing-section landing-pricing grid gap-5 xl:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)] xl:items-start" id="pricing">
         <div class="landing-pricing-copy">
           <p class="landing-kicker">Tarif de lancement</p>
           <h2>5EUR / mois pour commenter plus régulièrement sans t'épuiser.</h2>
@@ -289,7 +289,7 @@
           <p class="landing-pricing-badge">Tarif lancement</p>
           <p class="landing-pricing-price">5EUR<span>/mois</span></p>
           <p class="landing-pricing-note">Pensé pour les indépendants qui veulent un outil utile, pas une suite de plus.</p>
-          <div class="landing-pricing-actions">
+          <div class="landing-pricing-actions mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a class="landing-button landing-button-primary" href="/app.html" data-track="cta_start_app_click">Tester l'app</a>
             <a class="landing-button landing-button-secondary" id="pricing-link" href="#" rel="noreferrer">Prendre l'accès</a>
           </div>
@@ -297,9 +297,9 @@
       </section>
     </main>
 
-    <footer class="landing-footer">
+    <footer class="landing-footer flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <p>ReplyPulse</p>
-      <div>
+      <div class="flex flex-col gap-3 sm:flex-row sm:gap-[18px]">
         <a href="#method">Méthode</a>
         <a href="#pricing">Prix</a>
         <a href="/app.html">App</a>

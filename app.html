@@ -8,19 +8,19 @@
 </head>
 <body class="page page-app antialiased">
   <main class="shell">
-    <section class="card app-header">
+    <section class="card app-header flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
       <div>
         <p class="eyebrow">ReplyPulse</p>
         <h1>Génère 3 réponses prêtes à copier</h1>
         <p class="lede">Colle un post, choisis le ton et récupère trois réponses courtes que tu peux copier telles quelles ou ajuster.</p>
       </div>
-      <div class="hero-actions">
+      <div class="hero-actions flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <a class="button" href="/index.html">Retour à la landing</a>
       </div>
     </section>
 
     <section class="card">
-      <div class="grid-2">
+      <div class="grid-2 grid gap-4 md:grid-cols-2">
         <label class="field">
           <span>Ton</span>
           <select id="tone">
@@ -43,14 +43,14 @@
         <textarea id="post-input" placeholder="Colle ici le post auquel tu veux répondre..."></textarea>
       </label>
 
-      <div class="toolbar">
+      <div class="toolbar mt-5 mb-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <button class="button button-primary" id="generate-button" type="button">Générer 3 réponses</button>
         <button class="button" id="clear-button" type="button">Vider</button>
       </div>
       <p class="status" id="status">Prêt.</p>
     </section>
 
-    <section class="grid-2">
+    <section class="grid-2 grid gap-4 lg:grid-cols-2">
       <article class="card">
         <h2>Réponses</h2>
         <div id="replies" class="stack">

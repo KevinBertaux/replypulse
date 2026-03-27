@@ -8,21 +8,21 @@
 </head>
 <body class="page page-admin antialiased">
   <main class="shell admin">
-    <section class="card app-header">
+    <section class="card app-header flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
       <div>
         <p class="eyebrow">ReplyPulse Admin</p>
         <h1>Piloter le recadrage et le test</h1>
         <p class="lede">Cette page sert à lire la télémétrie locale, à simuler les coûts et à garder le projet honnête.</p>
       </div>
-      <div class="hero-actions">
+      <div class="hero-actions flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <a class="button" href="/app.html">Retour app</a>
         <a class="button" href="/v1-plan.html">Cadre 0.1</a>
         <a class="button" href="/mockups.html">Mockups UI</a>
       </div>
     </section>
 
-    <section class="admin-grid">
-      <div class="admin-stack">
+    <section class="admin-grid grid gap-4 lg:grid-cols-[1.2fr_.8fr]">
+      <div class="admin-stack grid gap-4">
         <article class="card">
           <h2>Télémétrie locale</h2>
           <div id="admin-stats" class="stats"></div>
@@ -35,10 +35,10 @@
         </article>
       </div>
 
-      <div class="admin-stack">
+      <div class="admin-stack grid gap-4">
         <article class="card">
           <h2>Simulateur de coût</h2>
-          <div class="simulator-grid">
+          <div class="simulator-grid grid gap-x-4 gap-y-3 md:grid-cols-2">
             <label class="field">
               <span>Fournisseur IA</span>
               <select id="provider-select">
