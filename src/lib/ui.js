@@ -8,7 +8,12 @@ export function escapeHtml(value) {
 }
 
 export function relativeDate(isoDate) {
-  const diff = Date.now() - new Date(isoDate).getTime();
+  const target = new Date(isoDate).getTime();
+  if (Number.isNaN(target)) {
+    return 'date inconnue';
+  }
+
+  const diff = Date.now() - target;
   const minutes = Math.max(1, Math.round(diff / 60000));
 
   if (minutes < 60) {

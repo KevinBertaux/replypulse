@@ -1,3 +1,11 @@
+function readEvents() {
+  try {
+    return JSON.parse(localStorage.getItem('replypulse_events') || '[]');
+  } catch {
+    return [];
+  }
+}
+
 export function track(eventName, props = {}) {
   if (window.plausible) {
     window.plausible(eventName, { props });
@@ -9,7 +17,7 @@ export function track(eventName, props = {}) {
     at: new Date().toISOString()
   };
 
-  const events = JSON.parse(localStorage.getItem('replypulse_events') || '[]');
+  const events = readEvents();
   events.unshift(payload);
   localStorage.setItem('replypulse_events', JSON.stringify(events.slice(0, 50)));
 }

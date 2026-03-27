@@ -17,9 +17,21 @@ const defaultConfig = {
   freeTrialGenerations: 5
 };
 
+function readJson(key, fallback) {
+  const raw = localStorage.getItem(key);
+  if (!raw) {
+    return fallback;
+  }
+
+  try {
+    return JSON.parse(raw);
+  } catch {
+    return fallback;
+  }
+}
+
 export function readStats() {
-  const raw = localStorage.getItem(KEYS.stats);
-  return raw ? { ...defaultStats, ...JSON.parse(raw) } : { ...defaultStats };
+  return { ...defaultStats, ...readJson(KEYS.stats, {}) };
 }
 
 export function incrementStat(key) {
@@ -30,8 +42,7 @@ export function incrementStat(key) {
 }
 
 export function readConfig() {
-  const raw = localStorage.getItem(KEYS.config);
-  return raw ? { ...defaultConfig, ...JSON.parse(raw) } : { ...defaultConfig };
+  return { ...defaultConfig, ...readJson(KEYS.config, {}) };
 }
 
 export function writeConfig(partialConfig) {
@@ -44,8 +55,7 @@ export function writeConfig(partialConfig) {
 }
 
 export function readHistory() {
-  const raw = localStorage.getItem(KEYS.history);
-  return raw ? JSON.parse(raw) : [];
+  return readJson(KEYS.history, []);
 }
 
 export function pushHistory(entry) {
