@@ -36,6 +36,127 @@ a {
   color: inherit;
 }
 
+@layer components {
+  .ui-shell {
+    @apply mx-auto px-4 pt-7 pb-16;
+    max-width: 1100px;
+  }
+
+  .ui-shell-narrow {
+    max-width: 860px;
+  }
+
+  .ui-shell-admin {
+    max-width: 1180px;
+  }
+
+  .ui-card {
+    @apply rounded-[18px] border p-6;
+    background: var(--surface);
+    border-color: var(--line);
+    box-shadow: var(--shadow);
+  }
+
+  .ui-eyebrow {
+    @apply mb-[10px] text-[0.9rem] uppercase tracking-[0.08em];
+    color: var(--accent);
+  }
+
+  .ui-lede {
+    @apply text-[1.05rem];
+  }
+
+  .ui-text-muted,
+  .ui-empty,
+  .ui-status {
+    color: var(--muted);
+  }
+
+  .ui-button {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full border px-4 text-center no-underline transition duration-150 ease-out;
+    background: rgba(255, 255, 255, 0.7);
+    border-color: var(--line);
+    cursor: pointer;
+    font: inherit;
+  }
+
+  .ui-button:hover {
+    transform: translateY(-1px);
+    border-color: var(--accent);
+  }
+
+  .ui-button-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .ui-button-primary:hover {
+    background: var(--accent-strong);
+  }
+
+  .ui-field {
+    @apply grid gap-2;
+  }
+
+  .ui-control {
+    @apply w-full rounded-[14px] border bg-white px-[14px] py-3;
+    border-color: var(--line);
+    color: var(--text);
+    font: inherit;
+  }
+
+  .ui-control-textarea {
+    min-height: 210px;
+    resize: vertical;
+  }
+
+  .ui-stack,
+  .ui-history {
+    @apply grid gap-3;
+  }
+
+  .ui-stats,
+  .ui-simulator-output {
+    @apply grid gap-2;
+  }
+
+  .ui-reply-card,
+  .ui-history-item {
+    @apply rounded-[14px] border p-4;
+    background: rgba(255, 255, 255, 0.65);
+    border-color: var(--line);
+  }
+
+  .ui-stat-row {
+    @apply flex items-center justify-between gap-4 py-2;
+    border-bottom: 1px solid rgba(216, 210, 198, 0.6);
+  }
+
+  .ui-upgrade {
+    @apply mb-[18px] border-y py-4;
+    border-color: var(--line);
+  }
+
+  .ui-note {
+    @apply rounded-[14px] border border-dashed px-[14px] py-3;
+    background: rgba(255, 255, 255, 0.5);
+    border-color: var(--line);
+  }
+
+  .ui-note-good {
+    color: #246b38;
+  }
+
+  .ui-note-warn {
+    color: #8b5c14;
+  }
+
+  .ui-note-bad {
+    color: #8a2230;
+  }
+}
+
 .shell {
   max-width: 1100px;
   margin: 0 auto;
@@ -155,24 +276,6 @@ h3 {
 .field span {
   display: block;
   margin-bottom: 8px;
-}
-
-textarea,
-select,
-input,
-button {
-  width: 100%;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: #fff;
-  color: var(--text);
-  font: inherit;
-  padding: 12px 14px;
-}
-
-textarea {
-  min-height: 210px;
-  resize: vertical;
 }
 
 .stack {

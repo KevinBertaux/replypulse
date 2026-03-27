@@ -7,67 +7,67 @@
   <script type="module" src="/src/app.js"></script>
 </head>
 <body class="page page-app antialiased">
-  <main class="shell">
-    <section class="card app-header flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+  <main class="ui-shell">
+    <section class="ui-card app-header flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
       <div>
-        <p class="eyebrow">ReplyPulse</p>
+        <p class="ui-eyebrow">ReplyPulse</p>
         <h1>Génère 3 réponses prêtes à copier</h1>
-        <p class="lede">Colle un post, choisis le ton et récupère trois réponses courtes que tu peux copier telles quelles ou ajuster.</p>
+        <p class="ui-lede ui-text-muted">Colle un post, choisis le ton et récupère trois réponses courtes que tu peux copier telles quelles ou ajuster.</p>
       </div>
       <div class="hero-actions flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-        <a class="button" href="/index.html">Retour à la landing</a>
+        <a class="ui-button w-full sm:w-auto" href="/index.html">Retour à la landing</a>
       </div>
     </section>
 
-    <section class="card">
+    <section class="ui-card mt-4">
       <div class="grid-2 grid gap-4 md:grid-cols-2">
-        <label class="field">
-          <span>Ton</span>
-          <select id="tone">
+        <label class="ui-field">
+          <span class="text-sm font-medium">Ton</span>
+          <select class="ui-control" id="tone">
             <option value="professionnel">Professionnel</option>
             <option value="chaleureux">Chaleureux</option>
             <option value="incisif">Incisif</option>
           </select>
         </label>
-        <label class="field">
-          <span>Longueur</span>
-          <select id="length">
+        <label class="ui-field">
+          <span class="text-sm font-medium">Longueur</span>
+          <select class="ui-control" id="length">
             <option value="courte">Courte</option>
             <option value="moyenne">Moyenne</option>
           </select>
         </label>
       </div>
 
-      <label class="field">
-        <span>Post source</span>
-        <textarea id="post-input" placeholder="Colle ici le post auquel tu veux répondre..."></textarea>
+      <label class="ui-field mt-4">
+        <span class="text-sm font-medium">Post source</span>
+        <textarea class="ui-control ui-control-textarea" id="post-input" placeholder="Colle ici le post auquel tu veux répondre..."></textarea>
       </label>
 
-      <div class="toolbar mt-5 mb-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-        <button class="button button-primary" id="generate-button" type="button">Générer 3 réponses</button>
-        <button class="button" id="clear-button" type="button">Vider</button>
+      <div class="mt-5 mb-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <button class="ui-button ui-button-primary w-full sm:w-auto" id="generate-button" type="button">Générer 3 réponses</button>
+        <button class="ui-button w-full sm:w-auto" id="clear-button" type="button">Vider</button>
       </div>
-      <p class="status" id="status">Prêt.</p>
+      <p class="ui-status" id="status">Prêt.</p>
     </section>
 
-    <section class="grid-2 grid gap-4 lg:grid-cols-2">
-      <article class="card">
+    <section class="mt-4 grid gap-4 lg:grid-cols-2">
+      <article class="ui-card">
         <h2>Réponses</h2>
-        <div id="replies" class="stack">
-          <p class="empty">Aucune réponse générée pour l'instant.</p>
+        <div id="replies" class="ui-stack">
+          <p class="ui-empty">Aucune réponse générée pour l'instant.</p>
         </div>
       </article>
 
-      <article class="card">
+      <article class="ui-card">
         <h2>Ton activité</h2>
-        <div class="stats" id="stats"></div>
-        <div class="upgrade">
-          <p class="muted">Les 5 premières générations sont offertes. Ensuite, tu peux passer à l'accès complet pour continuer sans limite.</p>
-          <a class="button button-primary" id="upgrade-link" href="#" rel="noreferrer">Débloquer l'accès complet à 5EUR/mois</a>
+        <div class="ui-stats" id="stats"></div>
+        <div class="ui-upgrade">
+          <p class="ui-text-muted">Les 5 premières générations sont offertes. Ensuite, tu peux passer à l'accès complet pour continuer sans limite.</p>
+          <a class="ui-button ui-button-primary mt-3 w-full sm:w-auto" id="upgrade-link" href="#" rel="noreferrer">Débloquer l'accès complet à 5EUR/mois</a>
         </div>
         <h3>Historique local</h3>
-        <div id="history" class="history">
-          <p class="empty">Pas encore d'historique.</p>
+        <div id="history" class="ui-history">
+          <p class="ui-empty">Pas encore d'historique.</p>
         </div>
       </article>
     </section>

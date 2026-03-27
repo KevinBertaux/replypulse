@@ -94,7 +94,7 @@ async function handleGenerate() {
 
 function handleClear() {
   postInput.value = '';
-  repliesEl.innerHTML = "<p class=\"empty\">Aucune réponse générée pour l'instant.</p>";
+  repliesEl.innerHTML = "<p class=\"ui-empty\">Aucune réponse générée pour l'instant.</p>";
   setStatus('Contenu vidé.');
 }
 
@@ -104,10 +104,10 @@ function setStatus(message) {
 
 function renderReplies(replies) {
   repliesEl.innerHTML = replies.map((reply, index) => `
-    <article class="reply-card">
+    <article class="ui-reply-card">
       <h3>Réponse ${index + 1}</h3>
       <p>${escapeHtml(reply)}</p>
-      <button class="button reply-copy" data-copy="${index}" type="button">Copier</button>
+      <button class="ui-button mt-3 w-full sm:w-auto" data-copy="${index}" type="button">Copier</button>
     </article>
   `).join('');
 
@@ -133,7 +133,7 @@ function renderStats() {
   ];
 
   statsEl.innerHTML = rows.map(([label, value]) => `
-    <div class="stat">
+    <div class="ui-stat-row">
       <span>${label}</span>
       <strong>${value}</strong>
     </div>
@@ -144,14 +144,14 @@ function renderHistory() {
   const history = readHistory();
 
   if (!history.length) {
-    historyEl.innerHTML = "<p class=\"empty\">Pas encore d'historique.</p>";
+    historyEl.innerHTML = "<p class=\"ui-empty\">Pas encore d'historique.</p>";
     return;
   }
 
   historyEl.innerHTML = history.map((entry) => `
-    <article class="history-item">
+    <article class="ui-history-item">
       <p><strong>${escapeHtml(entry.tone)}</strong> · ${escapeHtml(entry.length)} · ${relativeDate(entry.createdAt)}</p>
-      <p class="muted">${escapeHtml(entry.post)}</p>
+      <p class="ui-text-muted">${escapeHtml(entry.post)}</p>
     </article>
   `).join('');
 }

@@ -80,41 +80,41 @@ function renderStats() {
   ];
 
   adminStats.innerHTML = rows.map(([label, value]) => `
-    <div class="stat">
+    <div class="ui-stat-row">
       <span>${label}</span>
       <strong>${value}</strong>
     </div>
   `).join('');
 
   if (stats.generations < 30) {
-    decisionStatus.className = 'note muted';
+    decisionStatus.className = 'ui-note ui-text-muted';
     decisionStatus.textContent = "Décision No-Go impossible pour l'instant : il faut au moins 30 générations pour lire autre chose que du bruit.";
   } else if (copyRate >= 35 && upgradeRate >= 5) {
-    decisionStatus.className = 'note status-good';
+    decisionStatus.className = 'ui-note ui-note-good';
     decisionStatus.textContent = "Signal encourageant : les gens copient, certains regardent l'offre, et le projet mérite d'aller en bêta.";
   } else if (copyRate >= 20) {
-    decisionStatus.className = 'note status-warn';
+    decisionStatus.className = 'ui-note ui-note-warn';
     decisionStatus.textContent = 'Signal moyen : usage visible mais monétisation encore fragile. Travailler la qualité des sorties et le pricing.';
   } else {
-    decisionStatus.className = 'note status-bad';
+    decisionStatus.className = 'ui-note ui-note-bad';
     decisionStatus.textContent = "No-Go probable si ce niveau persiste : les réponses ne donnent pas assez envie d'être copiées.";
   }
 }
 
 function renderRoadmap() {
   roadmapSummary.innerHTML = ROADMAP_ITEMS.map((item) => `
-    <article class="history-item">
+    <article class="ui-history-item">
       <p><strong>${item.label}</strong></p>
-      <p class="muted">Statut: ${translateStatus(item.status)}</p>
+      <p class="ui-text-muted">Statut: ${translateStatus(item.status)}</p>
     </article>
   `).join('');
 }
 
 function renderScopes() {
   scopesSummary.innerHTML = SCOPE_ITEMS.map((item) => `
-    <article class="history-item">
+    <article class="ui-history-item">
       <p><strong>${item.name}</strong></p>
-      <p class="muted">Statut: ${translateStatus(item.status)}</p>
+      <p class="ui-text-muted">Statut: ${translateStatus(item.status)}</p>
       <p>${item.detail}</p>
     </article>
   `).join('');
@@ -140,7 +140,7 @@ function renderSimulator() {
     ['Utilisateurs couverts par le budget', usersCovered],
     ['Lecture prudente', usersCovered > 0 ? Math.floor(usersCovered * 0.8) : 0]
   ].map(([label, value]) => `
-    <div class="stat">
+    <div class="ui-stat-row">
       <span>${label}</span>
       <strong>${value}</strong>
     </div>
