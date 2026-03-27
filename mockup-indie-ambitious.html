@@ -31,41 +31,41 @@
       color: var(--text);
       font: 16px/1.55 "Instrument Sans", sans-serif;
     }
-    .shell {
+    .amb-shell {
       max-width: 1260px;
       margin: 0 auto;
       padding: 22px 18px 64px;
     }
-    .frame,
-    .card,
-    .reply {
+    .amb-frame,
+    .amb-card,
+    .amb-reply {
       border: 1px solid var(--line);
       border-radius: 28px;
       background: var(--surface);
       box-shadow: var(--shadow);
       backdrop-filter: blur(10px);
     }
-    .frame {
+    .amb-frame {
       padding: 24px;
     }
-    .topbar {
+    .amb-topbar {
       display: flex;
       justify-content: space-between;
       gap: 16px;
       align-items: center;
       margin-bottom: 20px;
     }
-    .brand {
+    .amb-brand {
       font: 800 0.96rem/1 "Syne", sans-serif;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--pink);
     }
-    .back {
+    .amb-back {
       color: var(--muted);
       text-decoration: none;
     }
-    .hero {
+    .amb-hero {
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       gap: 18px;
@@ -76,18 +76,21 @@
       letter-spacing: -0.06em;
       max-width: 700px;
     }
-    .lede {
+    .amb-lede {
       max-width: 640px;
       color: var(--muted);
       font-size: 1.08rem;
     }
-    .badges {
+    .amb-muted {
+      color: var(--muted);
+    }
+    .amb-badges {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin-top: 18px;
     }
-    .badge {
+    .amb-badge {
       display: inline-flex;
       align-items: center;
       min-height: 34px;
@@ -96,28 +99,28 @@
       font-size: 0.9rem;
       font-weight: 700;
     }
-    .badge-orange { background: rgba(255, 122, 24, 0.14); color: #c95d08; }
-    .badge-pink { background: rgba(255, 79, 135, 0.12); color: #c22b65; }
-    .badge-blue { background: rgba(31, 101, 255, 0.12); color: #1855d8; }
-    .card {
+    .amb-badge-orange { background: rgba(255, 122, 24, 0.14); color: #c95d08; }
+    .amb-badge-pink { background: rgba(255, 79, 135, 0.12); color: #c22b65; }
+    .amb-badge-blue { background: rgba(31, 101, 255, 0.12); color: #1855d8; }
+    .amb-card {
       padding: 22px;
     }
-    .grid {
+    .amb-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
       margin-top: 18px;
     }
-    .demo {
+    .amb-demo {
       display: grid;
       gap: 14px;
     }
-    .modes {
+    .amb-modes {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
     }
-    .mode {
+    .amb-mode {
       min-height: 40px;
       padding: 0 14px;
       border: 1px solid var(--line);
@@ -127,99 +130,99 @@
       color: var(--text);
       font: inherit;
     }
-    .mode.is-active {
+    .amb-mode.is-active {
       background: var(--surface-strong);
       border-color: rgba(255, 122, 24, 0.36);
       color: #b9540a;
       font-weight: 700;
     }
-    .sample {
+    .amb-sample {
       padding: 18px;
       border-radius: 22px;
       background: rgba(255, 255, 255, 0.6);
       border: 1px solid var(--line);
     }
-    .reply-list {
+    .amb-reply-list {
       display: grid;
       gap: 12px;
     }
-    .reply {
+    .amb-reply {
       padding: 16px;
       background: rgba(255, 255, 255, 0.64);
     }
-    .reply h3 {
+    .amb-reply h3 {
       margin-bottom: 8px;
       font-size: 0.9rem;
       color: var(--pink);
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
-    .foot {
+    .amb-foot {
       margin-top: 16px;
       color: var(--muted);
     }
     @media (max-width: 980px) {
-      .hero,
-      .grid {
+      .amb-hero,
+      .amb-grid {
         grid-template-columns: 1fr;
       }
     }
   </style>
 </head>
 <body>
-  <main class="shell">
-    <section class="frame">
-      <div class="topbar">
-        <div class="brand">ReplyPulse / Indé ambitieux</div>
-        <a class="back" href="/mockups.html">Retour aux mockups</a>
+  <main class="amb-shell">
+    <section class="amb-frame">
+      <div class="amb-topbar">
+        <div class="amb-brand">ReplyPulse / Indé ambitieux</div>
+        <a class="amb-back" href="/mockups.html">Retour aux mockups</a>
       </div>
 
-      <div class="hero">
-        <section class="card">
+      <div class="amb-hero">
+        <section class="amb-card">
           <h1>La version qui parle aux indépendants qui veulent paraître visibles, vifs et sûrs d'eux.</h1>
-          <p class="lede">
+          <p class="amb-lede">
             Cette direction assume plus d'énergie. Elle transforme ReplyPulse en outil de momentum personnel : tu replies vite, tu restes dans la conversation, tu ne laisses pas passer les occasions de paraître pertinent.
           </p>
-          <div class="badges">
-            <span class="badge badge-orange">Ambitieux</span>
-            <span class="badge badge-pink">Visible</span>
-            <span class="badge badge-blue">Rapide</span>
+          <div class="amb-badges">
+            <span class="amb-badge amb-badge-orange">Ambitieux</span>
+            <span class="amb-badge amb-badge-pink">Visible</span>
+            <span class="amb-badge amb-badge-blue">Rapide</span>
           </div>
         </section>
 
-        <aside class="card demo">
+        <aside class="amb-card amb-demo">
           <div>
             <h2>Mode de présence</h2>
-            <p class="muted">Le mockup change le discours et les réponses selon l'intention choisie.</p>
+            <p class="amb-muted">Le mockup change le discours et les réponses selon l'intention choisie.</p>
           </div>
 
-          <div class="modes">
-            <button class="mode is-active" data-mode="visible" type="button">Rester visible</button>
-            <button class="mode" data-mode="credible" type="button">Montrer son niveau</button>
-            <button class="mode" data-mode="network" type="button">Créer l'ouverture</button>
+          <div class="amb-modes">
+            <button class="amb-mode is-active" data-mode="visible" type="button">Rester visible</button>
+            <button class="amb-mode" data-mode="credible" type="button">Montrer son niveau</button>
+            <button class="amb-mode" data-mode="network" type="button">Créer l'ouverture</button>
           </div>
 
-          <div class="sample" id="mode-copy"></div>
-          <div class="reply-list" id="mode-replies"></div>
+          <div class="amb-sample" id="mode-copy"></div>
+          <div class="amb-reply-list" id="mode-replies"></div>
         </aside>
       </div>
 
-      <section class="grid">
-        <article class="card">
+      <section class="amb-grid">
+        <article class="amb-card">
           <h2>Ce que ça vend</h2>
           <p>Pas seulement un gain de temps. Une sensation d'élan. Un outil pour ne pas rater le moment où tu pourrais être vu.</p>
         </article>
-        <article class="card">
+        <article class="amb-card">
           <h2>Ce que ça peut séduire</h2>
           <p>Les indépendants qui vivent LinkedIn comme un terrain d'image, de réseau et d'autorité plus que comme une simple corvée de contenu.</p>
         </article>
-        <article class="card">
+        <article class="amb-card">
           <h2>Le risque</h2>
           <p>Si on force trop cette direction, le produit peut paraître plus personal brand que véritablement utile au quotidien.</p>
         </article>
       </section>
 
-      <p class="foot">Cette piste est utile si tu veux une marque plus incarnée, plus mémorable et moins micro-SaaS générique.</p>
+      <p class="amb-foot">Cette piste est utile si tu veux une marque plus incarnée, plus mémorable et moins micro-SaaS générique.</p>
     </section>
   </main>
 
@@ -259,7 +262,7 @@
       const mode = modes[name];
       copyEl.innerHTML = `<strong>Promesse associée</strong><p>${mode.copy}</p>`;
       repliesEl.innerHTML = mode.replies.map((reply, index) => `
-        <article class="reply">
+        <article class="amb-reply">
           <h3>Réponse ${index + 1}</h3>
           <p>${reply}</p>
         </article>

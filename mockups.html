@@ -28,24 +28,24 @@
       color: var(--text);
       font: 16px/1.55 "Instrument Sans", sans-serif;
     }
-    .wrap {
+    .lab-wrap {
       max-width: 1160px;
       margin: 0 auto;
       padding: 40px 18px 64px;
     }
-    .hero,
-    .card {
+    .lab-hero,
+    .lab-card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 28px;
       box-shadow: var(--shadow);
       backdrop-filter: blur(12px);
     }
-    .hero {
+    .lab-hero {
       padding: 36px;
       margin-bottom: 18px;
     }
-    .eyebrow {
+    .lab-eyebrow {
       margin: 0 0 14px;
       color: var(--accent);
       font-size: 0.88rem;
@@ -59,24 +59,24 @@
       font: 700 clamp(2.4rem, 5vw, 4.6rem)/0.94 "Newsreader", serif;
       letter-spacing: -0.04em;
     }
-    .lede {
+    .lab-lede {
       max-width: 760px;
       color: var(--muted);
       font-size: 1.1rem;
     }
-    .grid {
+    .lab-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
     }
-    .card {
+    .lab-card {
       padding: 24px;
     }
-    .card h2 {
+    .lab-card h2 {
       font-size: 1.3rem;
       margin-bottom: 12px;
     }
-    .tag {
+    .lab-tag {
       display: inline-flex;
       align-items: center;
       min-height: 32px;
@@ -87,12 +87,12 @@
       font-size: 0.88rem;
       font-weight: 700;
     }
-    .link-list {
+    .lab-link-list {
       display: grid;
       gap: 14px;
       margin-top: 18px;
     }
-    a.mock-link {
+    a.lab-link {
       display: block;
       color: inherit;
       text-decoration: none;
@@ -101,63 +101,63 @@
       padding: 18px;
       transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
     }
-    a.mock-link:hover {
+    a.lab-link:hover {
       transform: translateY(-2px);
       border-color: rgba(199, 93, 44, 0.45);
       background: rgba(255, 255, 255, 0.74);
     }
-    .mock-link strong {
+    .lab-link strong {
       display: block;
       margin-bottom: 6px;
       font-size: 1.05rem;
     }
-    .muted {
+    .lab-muted {
       color: var(--muted);
     }
     @media (max-width: 900px) {
-      .grid {
+      .lab-grid {
         grid-template-columns: 1fr;
       }
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <section class="hero">
-      <p class="eyebrow">ReplyPulse UI Lab</p>
+  <main class="lab-wrap">
+    <section class="lab-hero">
+      <p class="lab-eyebrow">ReplyPulse UI Lab</p>
       <h1>Trois directions radicalement différentes pour tester la forme avant d'ajouter du code.</h1>
-      <p class="lede">
+      <p class="lab-lede">
         Même produit, trois langages visuels. L'objectif ici n'est pas de choisir la plus jolie page. L'objectif est de voir laquelle donne envie à un freelance B2B de tester l'outil sans avoir l'impression d'ouvrir une vieille doc.
       </p>
     </section>
 
-    <section class="grid">
-      <article class="card">
-        <span class="tag">Éditorial premium</span>
-        <div class="link-list">
-          <a class="mock-link" href="/mockup-editorial-premium.html">
+    <section class="lab-grid">
+      <article class="lab-card">
+        <span class="lab-tag">Éditorial premium</span>
+        <div class="lab-link-list">
+          <a class="lab-link" href="/mockup-editorial-premium.html">
             <strong>Ouvrir le prototype</strong>
-            <span class="muted">Texture papier, typographie de magazine, sensation de produit exigeant et calme.</span>
+            <span class="lab-muted">Texture papier, typographie de magazine, sensation de produit exigeant et calme.</span>
           </a>
         </div>
       </article>
 
-      <article class="card">
-        <span class="tag">SaaS sharp</span>
-        <div class="link-list">
-          <a class="mock-link" href="/mockup-saas-sharp.html">
+      <article class="lab-card">
+        <span class="lab-tag">SaaS sharp</span>
+        <div class="lab-link-list">
+          <a class="lab-link" href="/mockup-saas-sharp.html">
             <strong>Ouvrir le prototype</strong>
-            <span class="muted">Grille nette, panneaux précis, impression de rigueur, vitesse et contrôle.</span>
+            <span class="lab-muted">Grille nette, panneaux précis, impression de rigueur, vitesse et contrôle.</span>
           </a>
         </div>
       </article>
 
-      <article class="card">
-        <span class="tag">Indé ambitieux</span>
-        <div class="link-list">
-          <a class="mock-link" href="/mockup-indie-ambitious.html">
+      <article class="lab-card">
+        <span class="lab-tag">Indé ambitieux</span>
+        <div class="lab-link-list">
+          <a class="lab-link" href="/mockup-indie-ambitious.html">
             <strong>Ouvrir le prototype</strong>
-            <span class="muted">Plus expressif, plus énergique, pensé pour les indépendants qui veulent paraître visibles et sûrs d'eux.</span>
+            <span class="lab-muted">Plus expressif, plus énergique, pensé pour les indépendants qui veulent paraître visibles et sûrs d'eux.</span>
           </a>
         </div>
       </article>

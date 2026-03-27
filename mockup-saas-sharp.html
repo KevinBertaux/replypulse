@@ -27,42 +27,42 @@
       color: var(--text);
       font: 16px/1.55 Inter, sans-serif;
     }
-    .shell {
+    .sharp-shell {
       max-width: 1260px;
       margin: 0 auto;
       padding: 24px 18px 64px;
     }
-    .hero,
-    .panel,
-    .metric,
-    .reply {
+    .sharp-hero,
+    .sharp-panel,
+    .sharp-metric,
+    .sharp-reply {
       background: linear-gradient(180deg, rgba(17, 24, 46, 0.98), rgba(12, 18, 34, 0.98));
       border: 1px solid var(--line);
       box-shadow: var(--shadow);
     }
-    .hero {
+    .sharp-hero {
       border-radius: 28px;
       padding: 24px;
     }
-    .topbar {
+    .sharp-topbar {
       display: flex;
       justify-content: space-between;
       gap: 16px;
       align-items: center;
       margin-bottom: 24px;
     }
-    .brand {
+    .sharp-brand {
       font: 700 0.94rem/1 "Space Grotesk", sans-serif;
       letter-spacing: 0.12em;
       color: var(--accent-2);
       text-transform: uppercase;
     }
-    .back {
+    .sharp-back {
       color: var(--muted);
       text-decoration: none;
       font-size: 0.94rem;
     }
-    .hero-grid {
+    .sharp-grid {
       display: grid;
       grid-template-columns: 0.92fr 1.08fr;
       gap: 18px;
@@ -73,36 +73,36 @@
       letter-spacing: -0.05em;
       max-width: 620px;
     }
-    .lede {
+    .sharp-lede {
       max-width: 560px;
       color: var(--muted);
       font-size: 1.04rem;
     }
-    .stack {
+    .sharp-stack {
       display: grid;
       gap: 14px;
     }
-    .metrics {
+    .sharp-metrics {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
       margin-top: 22px;
     }
-    .metric,
-    .panel,
-    .reply {
+    .sharp-metric,
+    .sharp-panel,
+    .sharp-reply {
       border-radius: 22px;
       padding: 18px;
     }
-    .metric strong {
+    .sharp-metric strong {
       display: block;
       font-size: 1.6rem;
       margin-top: 8px;
     }
-    .muted {
+    .sharp-muted {
       color: var(--muted);
     }
-    .panel .tag {
+    .sharp-panel .sharp-tag {
       display: inline-flex;
       min-height: 30px;
       align-items: center;
@@ -115,13 +115,13 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    .scenario-list {
+    .sharp-scenario-list {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin: 14px 0 18px;
     }
-    .scenario {
+    .sharp-scenario {
       min-height: 38px;
       padding: 0 14px;
       border: 1px solid var(--line);
@@ -131,32 +131,32 @@
       cursor: pointer;
       font: inherit;
     }
-    .scenario.is-active {
+    .sharp-scenario.is-active {
       border-color: rgba(92, 224, 208, 0.34);
       background: rgba(92, 224, 208, 0.12);
       color: #aaf5ec;
       font-weight: 700;
     }
-    .post {
+    .sharp-post {
       padding: 16px;
       border-radius: 18px;
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--line);
       color: var(--muted);
     }
-    .reply-grid {
+    .sharp-reply-grid {
       display: grid;
       gap: 12px;
       margin-top: 14px;
     }
-    .reply h3 {
+    .sharp-reply h3 {
       margin-bottom: 10px;
       color: var(--accent-2);
       font-size: 0.88rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    .note {
+    .sharp-note {
       margin-top: 14px;
       padding: 14px;
       border-radius: 16px;
@@ -165,64 +165,64 @@
       color: #d8ffeb;
     }
     @media (max-width: 980px) {
-      .hero-grid,
-      .metrics {
+      .sharp-grid,
+      .sharp-metrics {
         grid-template-columns: 1fr;
       }
     }
   </style>
 </head>
 <body>
-  <main class="shell">
-    <section class="hero">
-      <div class="topbar">
-        <div class="brand">ReplyPulse / SaaS sharp</div>
-        <a class="back" href="/mockups.html">Retour aux mockups</a>
+  <main class="sharp-shell">
+    <section class="sharp-hero">
+      <div class="sharp-topbar">
+        <div class="sharp-brand">ReplyPulse / SaaS sharp</div>
+        <a class="sharp-back" href="/mockups.html">Retour aux mockups</a>
       </div>
 
-      <div class="hero-grid">
-        <section class="stack">
+      <div class="sharp-grid">
+        <section class="sharp-stack">
           <div>
-            <p class="brand">Gain de temps mesurable</p>
+            <p class="sharp-brand">Gain de temps mesurable</p>
             <h1>Une direction plus nette, plus crédible, plus outil de travail.</h1>
-            <p class="lede">
+            <p class="sharp-lede">
               Ici, ReplyPulse ressemble à un petit SaaS précis. L'accent n'est pas sur le rêve ou l'éditorial. L'accent est sur l'efficacité, les signaux, les scénarios et la sensation de contrôle.
             </p>
           </div>
 
-          <div class="metrics">
-            <article class="metric">
-              <span class="muted">Temps gagné</span>
+          <div class="sharp-metrics">
+            <article class="sharp-metric">
+              <span class="sharp-muted">Temps gagné</span>
               <strong>12 min</strong>
-              <span class="muted">par session estimée</span>
+              <span class="sharp-muted">par session estimée</span>
             </article>
-            <article class="metric">
-              <span class="muted">Taux de copie cible</span>
+            <article class="sharp-metric">
+              <span class="sharp-muted">Taux de copie cible</span>
               <strong>35%</strong>
-              <span class="muted">seuil de lecture 0.1</span>
+              <span class="sharp-muted">seuil de lecture 0.1</span>
             </article>
-            <article class="metric">
-              <span class="muted">Prix bêta</span>
+            <article class="sharp-metric">
+              <span class="sharp-muted">Prix bêta</span>
               <strong>5EUR</strong>
-              <span class="muted">mensuels</span>
+              <span class="sharp-muted">mensuels</span>
             </article>
           </div>
         </section>
 
-        <aside class="panel">
-          <span class="tag">Scenario simulator</span>
+        <aside class="sharp-panel">
+          <span class="sharp-tag">Scenario simulator</span>
           <h2>Prévisualisation produit</h2>
-          <p class="muted">Le mockup change de post, de réponses et de note produit selon le scénario choisi.</p>
+          <p class="sharp-muted">Le mockup change de post, de réponses et de note produit selon le scénario choisi.</p>
 
-          <div class="scenario-list">
-            <button class="scenario is-active" data-scenario="insight" type="button">Post insight</button>
-            <button class="scenario" data-scenario="opinion" type="button">Post opinion</button>
-            <button class="scenario" data-scenario="experience" type="button">Retour terrain</button>
+          <div class="sharp-scenario-list">
+            <button class="sharp-scenario is-active" data-scenario="insight" type="button">Post insight</button>
+            <button class="sharp-scenario" data-scenario="opinion" type="button">Post opinion</button>
+            <button class="sharp-scenario" data-scenario="experience" type="button">Retour terrain</button>
           </div>
 
-          <div class="post" id="scenario-post"></div>
-          <div class="reply-grid" id="scenario-replies"></div>
-          <div class="note" id="scenario-note"></div>
+          <div class="sharp-post" id="scenario-post"></div>
+          <div class="sharp-reply-grid" id="scenario-replies"></div>
+          <div class="sharp-note" id="scenario-note"></div>
         </aside>
       </div>
     </section>
@@ -268,7 +268,7 @@
       const scenario = scenarios[name];
       postEl.innerHTML = `<strong>Post LinkedIn</strong><p>${scenario.post}</p>`;
       repliesEl.innerHTML = scenario.replies.map((reply, index) => `
-        <article class="reply">
+        <article class="sharp-reply">
           <h3>Réponse ${index + 1}</h3>
           <p>${reply}</p>
         </article>
